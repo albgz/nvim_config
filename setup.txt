@@ -1,0 +1,3 @@
+brew install ripgrep
+brew install cargo
+cargo install tree-setter-cli
